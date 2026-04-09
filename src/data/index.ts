@@ -4,16 +4,53 @@ import { colors } from '../utils/constants'
 import type { Employment, Employe } from '../interfaces'
 
 export const EmploymentData: Employment[] = [
+	{
+		jobTitle:"Frontend Enginner:",
+		period: "Agosto 2024 - Actualmente / Tiempo completo",
+		companyLogo: company_logos.periferia,
+        urlSite: 'https://periferiaitgroup.com/',
+		functions: [
+
+		],
+		jobPosition: [
+
+		],
+		stackDev: [
+
+		],
+		proyects: [
+
+		],
+		colorTheme: (op) => colors.bold(op)
+	},
 	//Periferia
 	{	
 		jobTitle:"Lider técnico frontend, Fábrica de desarrollo:",
-		period: "Junio 2023 - Actualmente / Tiempo completo",
+		period: "Junio 2023 - Agosto 20244 / Tiempo completo",
 		companyLogo: company_logos.periferia,
         urlSite: 'https://periferiaitgroup.com/',
-		body: [
-			"Liderar y delegar funciones al equipo de desarrollo.", 
-			"Apoyo técnico a proyectos en diferentes tecnologías web.", 
-			"Ocasionalmente dictar semilleros front end."
+		functions: [
+			{
+				function : "Liderar y delegar funciones al equipo de desarrollo:",
+				descriptions: [
+					" Coordinación y supervisión del equipo de desarrolladores para asegurar la entrega oportuna y de alta calidad de las historias de usuario.",
+					"Asignación estratégica de tareas y seguimiento del progreso del equipo para cumplir con los objetivos del proyecto."
+				]
+			}, 
+			{
+				function : "Proveer soporte técnico en proyectos de tecnologías web diversas:", 
+				descriptions: [
+					"Asistencia técnica especializada en una amplia gama de tecnologías web, incluyendo [React, Angular, GraphQl].",
+					"Resolución de problemas y optimización de aplicaciones web para mejorar el rendimiento y la funcionalidad."
+				]
+			},
+			{
+				function : "Facilitar talleres y seminarios ocasionales de front-end:",
+				descriptions: [
+					"Diseño y ejecución de semilleros y talleres educativos enfocados en desarrollo front-end, con el objetivo de capacitar a nuevos desarrolladores.",
+					"Enseñanza de buenas prácticas, herramientas y frameworks front-end actuales para fomentar el crecimiento profesional de los participantes."
+				]
+			}
 		],
 		jobPosition: [
 			{
@@ -40,15 +77,39 @@ export const EmploymentData: Employment[] = [
 		period: "Septiembre 2021 - Junio 2023 / Tiempo completo",
 		companyLogo: company_logos.adl,
         urlSite: 'https://www.adldigitallab.com/',
-		body: [
-			"Participar en la definición del producto.",
-			"Implementar y crear microfrontends.",
-			"Se logro mejorar la seguridad del aplicativo y la optimización del SEO.",
-			"Definición e implementación de arquitectura por organismos.",
-			"Se logra aumentar la cobertura de pruebas unitarias de 90%.",
-			"Se logra reducir los code smells a menos del 10%.",
-			"Se logra reducir el codigo repetido a menos del 8%.",
-			"Maquetación responsive design de todas las vistas."
+		functions: [
+			{
+				function : "Participar en la definición del producto.",
+				descriptions: ["Falta descripción"]
+			}, 
+			{
+				function : "Implementar y crear microfrontends.",
+				descriptions: ["Falta descripción"]
+			}, 
+			{
+				function : "Se logro mejorar la seguridad del aplicativo y la optimización del SEO.",
+				descriptions: ["Falta descripción"]
+			}, 
+			{
+				function : "Definición e implementación de arquitectura por organismos.",
+				descriptions: ["Falta descripción"]
+			}, 
+			{
+				function : "Se logra aumentar la cobertura de pruebas unitarias de 90%.",
+				descriptions: ["Falta descripción"]
+			}, 
+			{
+				function : "Se logra reducir los code smells a menos del 10%.",
+				descriptions: ["Falta descripción"]
+			}, 
+			{
+				function : "Se logra reducir el codigo repetido a menos del 8%.",
+				descriptions: ["Falta descripción"]
+			}, 
+			{
+				function :  "Maquetación responsive design de todas las vistas.",
+				descriptions: ["Falta descripción"]
+			}, 
 		],
 		stackDev: [
 			icons_tech.reactjs,
@@ -72,17 +133,47 @@ export const EmploymentData: Employment[] = [
         urlSite: 'https://www.mineducacion.gov.co/portal/',
 		jobTitle:"Desarrollador fullstack",
 		period: "Marzo 2022 - Febrero 2023 / Freelance",
-		body: [
-			"Se logra migrar al 100% el aplicativo a Angular 13.",
-			"Diseño e implementación de infraestructura y frontend.",
-			"Aprovisionamiento de infraestructura (linux+docker+nginx).",
-			"Diseño de mocks con figma.",
-			"Se logra mejorar la UI/UX con bootstrap.",
-			"Se implementan el consumo de servicios de geolicalización y mapas.",
-			"Maquetación de todas las vistas en responsive design.",
-			"Se implementan metodos para optimizar la seguridad del app.",
-			"Se logra dockerizar microservicios en JAVA y el proyecto angular.",
-			"Automatizacion y despliegues continuos."
+		functions: [
+			{
+				function : "Se logra migrar al 100% el aplicativo a Angular 13.",
+				descriptions: []
+			}, 
+			{
+				function : "Diseño e implementación de infraestructura y frontend.",
+				descriptions: []
+			}, 
+			{
+				function : "Aprovisionamiento de infraestructura (linux+docker+nginx).",
+				descriptions: []
+			}, 
+			{
+				function : "Diseño de mocks con figma.",
+				descriptions: []
+			}, 
+			{
+				function : "Se logra mejorar la UI/UX con bootstrap.",
+				descriptions: []
+			}, 
+			{
+				function : "Se implementan el consumo de servicios de geolicalización y mapas.",
+				descriptions: []
+			}, 
+			{
+				function : "Maquetación de todas las vistas en responsive design.",
+				descriptions: []
+			}, 
+			{
+				function : "Se implementan metodos para optimizar la seguridad del app.",
+				descriptions: []
+			}, 
+			{
+				function : "Se logra dockerizar microservicios en JAVA y el proyecto angular.",
+				descriptions: []
+			}, 
+			{
+				function : "Automatizacion y despliegues continuos.",
+				descriptions: []
+			},
 		],
 		stackDev: [
 			icons_tech.angular,
@@ -106,13 +197,31 @@ export const EmploymentData: Employment[] = [
         urlSite: 'https://saludelectronica.com/',
 		jobTitle:"Desarrollador fullstack:",
 		period: "Abril 2023 - Actualmente / Freelance",
-		body: [
-			"Participar en la definición del producto.",
-			"Dividir funcionalidades en componentes atomicos.",
-			"Maquetación responsive design de todas las vistas.",
-			"Diseño y uso de bases de datos.",
-			"Optimización del rendimiento de las consultas en MongoDB.",
-			"Optimización del rendimiento en el renderizado con datos masivos.",
+		functions: [
+			{
+				function : "Participar en la definición del producto.",
+				descriptions: []
+			},
+			{
+				function : "Dividir funcionalidades en componentes atomicos.",
+				descriptions: []
+			},
+			{
+				function : "Maquetación responsive design de todas las vistas.",
+				descriptions: []
+			},
+			{
+				function : "Diseño y uso de bases de datos.",
+				descriptions: []
+			},
+			{
+				function : "Optimización del rendimiento de las consultas en MongoDB.",
+				descriptions: []
+			},
+			{
+				function : "Optimización del rendimiento en el renderizado con datos masivos.",
+				descriptions: []
+			},
 		],
 		stackDev: [
 			icons_tech.nextjs,
@@ -134,11 +243,23 @@ export const EmploymentData: Employment[] = [
         urlSite: 'https://radioenlacesas.com/',
 		jobTitle:"Desarrollador junior:",
 		period: "Agosto 2015 - Agosto 2016 / Tiempo completo",
-		body: [
-			"Diseño y desarrollo de pagina web corporativa.",
-			"Maquetación responsive design de todas las vistas.",
-			"Diseño y desarrollo de aplicación web para manejo de inventario interno.",
-			"Optimización del rendimiento de las consultas en MongoDB."
+		functions: [
+			{
+				function : "Diseño y desarrollo de pagina web corporativa.",
+				descriptions: []
+			},
+			{
+				function : "Maquetación responsive design de todas las vistas.",
+				descriptions: []
+			},
+			{
+				function : "Diseño y desarrollo de aplicación web para manejo de inventario interno.",
+				descriptions: []
+			},
+			{
+				function : "Optimización del rendimiento de las consultas en MongoDB.",
+				descriptions: []
+			},
 		],
 		stackDev: [
 			icons_tech.html,
@@ -157,10 +278,19 @@ export const EmploymentData: Employment[] = [
         urlSite: 'https://adimpresossas.com/',
 		jobTitle:"Diseñador publicista + Desarrollador junior:",
 		period: "Febrero 2011 - Enero 2015 / Tiempo completo",
-		body: [
-			"Diseño y desarrollo de pagina web corporativa.",
-			"Maquetación responsive design de todas las vistas.",
-			"Diseño de publicidad general en COREL DRAWN e Illustrator",
+		functions: [
+			{
+				function : "Diseño y desarrollo de pagina web corporativa.",
+				descriptions: []
+			},
+			{
+				function : "Maquetación responsive design de todas las vistas.",
+				descriptions: []
+			},
+			{
+				function : "Diseño de publicidad general en COREL DRAWN e Illustrator",
+				descriptions: []
+			},
 		],
 		stackDev: [
 			icons_tech.javascript,

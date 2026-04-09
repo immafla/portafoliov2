@@ -11,14 +11,26 @@ const { firstName, lastName, profesion, aboutMe } = Astro.props
 ---
 <section class="experience">
 
-    <div class="container-experience">
+    
 
+    <div class="container-experience">
+        
         <div class="button-work">
+
+            <span class="relative inline-flex overflow-hidden rounded-md p-[3px]"> 
+                <span class="absolute inset-[-1000%] animate-[spin_2s_linear_infinite] bg-[conic-gradient(from_90deg_at_50%_50%,#51E4B8_0%,#21554E_50%,#51E4B8_100%)]"></span> 
+                <div class="inline-flex items-center justify-center w-full px-4 py-3 text-sm text-green-950 bg-green-100 rounded-md cursor-pointer dark:bg-gray-950 dark:text-white/80 backdrop-blur-3xl whitespace-nowrap"> 
+                    Disponible para trabajar 
+                </div> 
+            </span>
+
             <Button label="Disponible para trabajar" />
         </div>
 
         <div class="my-brand">
-            <img src="icons/logo_0.svg" alt="">
+            <div class="logo">
+                <img src="icons/logo_0.svg" alt="">
+            </div>
             <div class="name">
                 <div class="names">
                     {firstName} </br>{lastName}
@@ -57,18 +69,41 @@ const { firstName, lastName, profesion, aboutMe } = Astro.props
                 flex-direction: row;
                 text-align: justify;
                 float: left;
+                gap: 9px;
+                .logo{
+                    flex-direction: column;
+                    align-items: flex-start;
+                }
                 .names {
                     display: flex;
                     flex-direction: column;
+
+        
+                    /* white-space: nowrap; 
+                    max-width: 119px;
+                    overflow: hidden;
+                    animation: typing 3.5s steps(4, end), blink-caret .5s step-end infinite;
+                    border-right: .15em solid orange; The typwriter cursor */
+                }
+
+                .names {
+                    font-size:200%;
+                }
+                .names:after {
+                    content:'';
+                    color:#C00;
+                    animation:write 20s linear;
+                    animation-fill-mode: forwards;
                 }
                 .name {
-                    font-size: 65px;
-                    line-height: 38px;
+                    font-size: 58px;
+                    line-height: 46px;
                     font-weight: 700;
                     width: -webkit-fill-available;
                 }
                 .profesion {
                     font-size: 20px;
+                    margin-top: -6px;
                 }
             }
             .about-me {
@@ -81,4 +116,57 @@ const { firstName, lastName, profesion, aboutMe } = Astro.props
             }
         }
     }
+
+    /* The typing effect */
+    @keyframes typing {
+        from { width: 0 }
+        to { width: 100% }
+    }
+
+    /* The typewriter cursor effect */
+    @keyframes blink-caret {
+        from, to { border-color: transparent }
+        50% { border-color: orange }
+    }
+
+
+
+    @keyframes write {
+        1% {
+            content:'|';
+        }
+        1% {
+            content:'I|';
+        }
+        2% {
+            content:'Iv|';
+        }
+        3% {
+            content:'Ivá|';
+        }
+        4% {
+            content:'Iván|';
+        }
+        
+        47% {
+            content:'Iván|';
+            color:#C00;
+        }
+        47% {
+            content:'Iván';
+            color:#C00;
+        }
+        49% {
+            content:'Iván|';
+            color:#C00;
+        }
+        99% {
+            content:'Iván|';
+            color:#000;
+        }
+        100% {
+            color:#000;
+            content:'Iván|';
+        }
+        }
 </style>

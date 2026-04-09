@@ -1,0 +1,13 @@
+---
+
+const { label } = Astro.props;
+
+---
+<section class="flex justify-center items-center ">
+    <button class="group flex justify-center p-2 max-w-10 max-h-10 rounded-md drop-shadow-xl text-white font-semibold hover:-translate-x-6 hover:rounded-[50%] transition-all duration-500 hover:from-[#331029] hover:to-[#310413]">
+        <slot />
+        <span class="absolute opacity-0 group-hover:opacity-100 group-hover:text-sm group-hover:translate-x-10 duration-700">
+            { label }
+        </span>
+    </button>
+</section>

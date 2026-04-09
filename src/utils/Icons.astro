@@ -1,0 +1,17 @@
+---
+import testAngular from '../../public/icons/angular-svgrepo-com.svg?raw'
+
+export interface Props {
+    name: any;
+};
+const { name } = Astro.props as Props;
+
+const map: Record<any, string> = {
+    'testAngular': testAngular,
+};
+
+const svg = map[name];
+
+---
+
+<Fragment set:html={ svg } style={{width:'32px'}}/>

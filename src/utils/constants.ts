@@ -5,4 +5,5 @@ export const colors = {
     saludelectronica: (opacity: number = 1) => `rgba(178,179,179,${opacity})`,
     radioenlace: (opacity: number = 1) => `rgba(252,235,16,${opacity})`,
     adimpresos: (opacity: number = 1) => `rgba(114,114,113,${opacity})`,
+    bold: (opacity: number = 1) => `rgba(238,66,78,${opacity})`,
 }

@@ -5,6 +5,22 @@ interface Props {
 	EmploymentData:Employment[]
 }
 
+// const observer = new IntersectionObserver(entries => {
+//   // Loop over the entries
+//   entries.forEach(entry => {
+//     // If the element is visible
+//     if (entry.isIntersecting) {
+//       // Add the animation class
+//       entry.target.classList.add('image-animation');
+//     }
+//   });
+// });
+
+// const viewbox = document.querySelectorAll('.image');
+// viewbox.forEach(image => {
+//   observer.observe(image);
+// });
+
 const { EmploymentData } = Astro.props;
 ---
 
@@ -13,23 +29,26 @@ const { EmploymentData } = Astro.props;
 		EmploymentData.map((itemEmploye, index) =>
 			<div class="item-timeline" style={{flexDirection: `${index%2==0 ? "row" : "row-reverse"}` }}>
 
+				{/* COMPANY LOGO */}
 				<div class="company-logo">
 					<a href={itemEmploye.urlSite}>
 						<img class="logoCompany" src={itemEmploye.companyLogo} width="220px" height="220px" style={{position: "relative", zIndex: 1}}/>
 					</a>
 				</div>
 				
+				{/* DIVISORES */}
 				<div class="t-container" style={{transform: `${index%2==0 ? "rotate(90deg)" : "rotate(-90deg)"} `}}>
 					<div class="horizontal-line" style={{backgroundColor: `${itemEmploye.colorTheme(1)}`}}></div>
 					<div class="vertical-line" style={{backgroundColor: `${itemEmploye.colorTheme(1)}`}}></div>
 					<div class="circle" style={{border: `6px solid ${itemEmploye.colorTheme(1)}`,backgroundColor: `rgba(20,48,51,1)`}}></div>
 				</div>
 
+				{/* CARD EMPLOYE */}
 				<div class="timeline-section">
 					<CardTimeline
 						title={itemEmploye.jobTitle}
 						subtitle={itemEmploye.period}
-						body={itemEmploye.body}
+						functions={itemEmploye.functions}
 						stackDev={itemEmploye.stackDev}
 						proyects={itemEmploye.proyects}
 						colorTheme={itemEmploye.colorTheme}
@@ -112,5 +131,22 @@ const { EmploymentData } = Astro.props;
 		max-width: 600px;
 		min-height: 400px;
 		max-height: 460px;
+	}
+
+
+	@keyframes enter-animation {
+	0% {
+		transform: translateY(100px);
+    opacity: 0;
+	}
+	100% {
+		transform: translateY(0);
+    opacity: 1;
+	}
+}
+	@media (prefers-reduced-motion: no-preference) {
+		.section-animation {
+			animation: enter-animation 0.8s 1;
+		}
 	}
 </style>
